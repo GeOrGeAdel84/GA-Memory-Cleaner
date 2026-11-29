@@ -1,4 +1,8 @@
-# GA Memory Cleaner
+<p align="center">
+  <img src="assets/ga-logo.png" alt="GA Logo" width="160" />
+</p>
+
+<h1 align="center"><strong>GA Memory Cleaner</strong></h1>
 
 A Windows RAM monitoring and working-set trimming utility by GeOrGe Adel. It provides a desktop interface for reviewing process memory use and optionally trimming the working sets of selected processes. An optional Windows service can perform scheduled cleanup in the background.
 
@@ -60,7 +64,7 @@ Service settings and logs are stored under `%ProgramData%\GeOrGe Adel MC\`. Revi
 - `app.ico` — application icon.
 - `GAMemoryCleaner.exe`, `GAMemoryCleaner-Updated.exe` — supplied Windows builds.
 
-## بالعربي
+## بالعربية
 
 **GA Memory Cleaner** أداة لويندوز لمراقبة استخدام الذاكرة وعرض العمليات الجارية. تقدر تختار عمليات وتطلب من ويندوز تقليل الـ **working set** الخاص بها. البرنامج لا يغلق العمليات ولا يحذف ملفات، وقد يعيد ويندوز تحميل البيانات إلى الذاكرة عند الحاجة؛ لذلك قد يكون التحسن مؤقتًا وقد تصبح بعض التطبيقات أبطأ قليلًا أثناء إعادة تحميل بياناتها.
 
