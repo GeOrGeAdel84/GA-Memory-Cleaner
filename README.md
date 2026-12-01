@@ -3,7 +3,10 @@
 </p>
 
 <h1 align="center"><strong>GA Memory Cleaner</strong></h1>
+<image>
+  <img width="1215" height="1267" alt="image" src="https://github.com/user-attachments/assets/7b51d850-26ac-4207-a640-75aafc0bada5" />
 
+</image>
 A Windows RAM monitoring and working-set trimming utility by GeOrGe Adel. It provides a desktop interface for reviewing process memory use and optionally trimming the working sets of selected processes. An optional Windows service can perform scheduled cleanup in the background.
 
 > **Important:** This tool does not close or terminate applications. It asks Windows to trim process working sets. Windows may bring those pages back when an application needs them, so this is temporary memory management, not a substitute for adding RAM or fixing an application with a memory leak. Trimming can make applications slower while they reload data.
