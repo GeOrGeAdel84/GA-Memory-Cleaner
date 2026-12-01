@@ -70,7 +70,7 @@ Service settings and logs are stored under `%ProgramData%\GeOrGe Adel MC\`. Revi
 - `app.ico` — application icon.
 - `GAMemoryCleaner.exe`, `GAMemoryCleaner-Updated.exe` — supplied Windows builds.
 
-## بالعربية
+## بالعربي
 
 **GA Memory Cleaner** أداة لويندوز لمراقبة استخدام الذاكرة وعرض العمليات الجارية. تقدر تختار عمليات وتطلب من ويندوز تقليل الـ **working set** الخاص بها. البرنامج لا يغلق العمليات ولا يحذف ملفات، وقد يعيد ويندوز تحميل البيانات إلى الذاكرة عند الحاجة؛ لذلك قد يكون التحسن مؤقتًا وقد تصبح بعض التطبيقات أبطأ قليلًا أثناء إعادة تحميل بياناتها.
 
